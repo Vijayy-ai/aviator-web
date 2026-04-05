@@ -1,0 +1,73 @@
+Aviator App Plan (Web Version)
+
+// Aviator ek online game app hai jisme user plane (aviator) ke flight ko dekhte hain aur certain time pe cash out karte hain. Yaha bataya gaya hai ki Web par Aviator Game kis tarah banta hai and usme kaunse features hone chahiye:
+
+1. User Registration & Login:
+   - User sign up kar sakte hain, login kar sakte hain (Email/Password, Mobile OTP, ya Social Login).
+   - Profile management.
+
+2. Home Screen / Lobby:
+   - Game lobby jisme live aviator round dikhaye jate hain.
+   - Live users, Leaderboard, Balance display.
+
+3. Cash/Wallet System:
+   - User apna wallet balance check kare, deposit/withdrawal kare.
+   - Integration with payment gateway (UPI, Cards, etc).
+   - Transaction history.
+
+4. Main Aviator Game Screen:
+   - Plane (aviator) animation jo random multiplier ke sath udata hai.
+   - User har round start hone se pehle bet laga sakte hain.
+   - Live multiplier increases till plane flies.
+   - User ko apne hisab se "Cash Out" button dabana hota hai before crash.
+   - Agar crash ke pehle cash out kiya toh win, warna loss.
+   - Real-time round progression - sabko ek hi multiplier dikhna chahiye.
+
+5. Betting System:
+   - Minimum & maximum bet limit.
+   - Multiple bets same round me allow karna (advanced feature).
+   - Display bet history, live bets of all users.
+
+6. Fair Game System:
+   - Provably fair algorithm (random number generation verify ho sake).
+   - Crash point transparency.
+
+7. Live Chat Support:
+   - Game ke sath chat box jaha users interact kar sake.
+
+8. Notifications & Updates:
+   - Game updates, winner announcements, deposit/success notifications.
+
+9. Responsible Gaming:
+   - Play limits, reality check reminders, self-exclusion option.
+
+10. Admin Panel:
+    - User management.
+    - Game rounds monitoring.
+    - Fraud detection and reporting.
+    - Financials overview.
+
+11. Mobile Responsive Design:
+    - Web app should work seamlessly on mobile & desktop browsers.
+
+12. Security:
+    - Data encryption, secure login, anti-fraud and fair play monitoring.
+
+**Technology Stack (Suggested):**
+- Frontend: React.js (ya koi bhi modern JS framework)
+- Backend: Node.js + Express
+- Database: MongoDB/PostgreSQL
+- Real-time: Socket.IO (Game state update & live user tracking)
+- Animation: Canvas/SVG/Three.js for aviator animation
+- Payment: Razorpay, Paytm, Stripe APIs
+
+**Workflow Short Summary:**
+1. User logs in/registers
+2. Adds money to wallet
+3. Joins game lobby, places a bet for next round
+4. Plane animation starts, multiplier increases
+5. User cashes out at x multiplier, else plane crash hone par bet loss
+6. Win/loss update balance + history shows
+
+Is tarah ek basic working aviator web app tyaar ki ja sakti hai with above core features. Advanced features may include:
+- Bonuses, Referral Program, Tournaments, Achievements, Analytics etc.
